@@ -1,3 +1,11 @@
+<!-- banner -->
+<a href="https://duomind-liart.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.svg" />
+    <img src="./.github/assets/banner.svg" width="100%" alt="Project banner" />
+  </picture>
+</a>
+
 # DuoMind — Personal Decision Intelligence
 
 **Team XYNOVA · GATEWAYS 2026 · Domain 3: Personal Productivity & Lifestyle**
